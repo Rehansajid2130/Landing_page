@@ -1,0 +1,35 @@
+
+.Header_container{
+    max-width: 1280px;
+    height: auto;
+    margin: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 16px;
+    align-items: center;
+  }
+  
+  .Img_setting{
+    width: 79px;
+    height: 42px;
+  }
+  
+  .list_menu ul{
+    margin: 0px;
+    padding: 0px;
+    justify-content: center;
+    display: flex;
+    list-style: none;
+    font-weight: 600;
+    gap: 24px;
+  }
+  button{
+    padding: 6px 16px 6px 16px;
+    gap: 10px;
+    background-color: var(--red);
+    color: white;
+    border: 0px;
+    font-size: 20px;
+  }
+  

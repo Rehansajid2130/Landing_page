@@ -1,0 +1,53 @@
+
+button{
+    padding: 6px 16px 6px 16px;
+    gap: 10px;
+    background-color: var(--red);
+    color: white;
+    border: 0px;
+    font-size: 20px;
+  }
+  
+  section{
+    display: flex;
+    padding: 20px;
+    padding-left: 120px;
+  }
+  .left_hero{
+    max-width:500px;;
+  }
+  .left_hero h1{
+    font-size: 75px;
+    font-weight: 800;
+    max-width: 595px;
+    line-height: 65px;
+  }
+  .left_hero p{
+    font-size: 12px;
+    font-weight: 600;
+    max-width: 400px;
+    color: gray;
+  }
+  
+  
+  .ShoeImg_setting{
+    max-width: 630px;
+    height: 487px;
+  }
+  .img_setting{
+    max-width: 32px;
+    height: 32px;
+  }
+  .hero_btn{
+    display: flex;
+    gap: 40px;
+  }
+  .secondary_btn{
+    background-color: transparent;
+    border: 2px solid gray;
+    color: gray;
+  }
+  .company_logo{
+    gap: 14px;
+    display: flex;
+  }
